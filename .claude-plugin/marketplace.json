@@ -2,25 +2,46 @@
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "samig-skills",
   "description": "Practical Claude Code skills extracted from real client work: UI design without the AI-slop look, UX craft for commerce and dashboards, and a pipeline for animated short-form videos.",
-  "owner": { "name": "Samig Iman", "url": "https://github.com/samigiman" },
+  "owner": {
+    "name": "Samig Iman",
+    "url": "https://github.com/samigiman"
+  },
   "plugins": [
     {
       "name": "anti-slop-skills",
       "description": "Design and audit UI without the AI-slop look: anti-slop-design, deslop-ui (with a code scanner) and deslop-copy (EN/AZ/RU).",
       "category": "design",
-      "keywords": ["design", "ui", "ai-slop", "audit", "copywriting"],
+      "keywords": [
+        "design",
+        "ui",
+        "ai-slop",
+        "audit",
+        "copywriting"
+      ],
       "homepage": "https://github.com/samigiman/anti-slop-skills",
-      "source": { "source": "github", "repo": "samigiman/anti-slop-skills" }
+      "source": {
+        "source": "github",
+        "repo": "samigiman/anti-slop-skills"
+      }
     },
     {
       "name": "ui-craft-skills",
       "description": "Six focused UX/UI skills: original product direction, reference-led design, commerce flows, operational dashboards, responsive verification and brand-preserving deslop.",
       "category": "design",
-      "keywords": ["ux", "ui", "ecommerce", "dashboard", "responsive"],
+      "keywords": [
+        "ux",
+        "ui",
+        "ecommerce",
+        "dashboard",
+        "responsive"
+      ],
       "homepage": "https://github.com/samigiman/ui-craft-skills",
       "license": "MIT",
       "strict": false,
-      "source": { "source": "github", "repo": "samigiman/ui-craft-skills" },
+      "source": {
+        "source": "github",
+        "repo": "samigiman/ui-craft-skills"
+      },
       "skills": [
         "./skills/product-ui-direction",
         "./skills/reference-led-web-design",
@@ -34,16 +55,42 @@
       "name": "shorts-video-skills",
       "description": "Animated 1080x1920 explainer videos for TikTok, Reels and Shorts: Canvas scene pipeline with word-synced captions, credit-safe ElevenLabs voiceovers, and fact-checked scripting.",
       "category": "media",
-      "keywords": ["video", "tiktok", "shorts", "reels", "elevenlabs"],
+      "keywords": [
+        "video",
+        "tiktok",
+        "shorts",
+        "reels",
+        "elevenlabs"
+      ],
       "homepage": "https://github.com/samigiman/shorts-video-skills",
       "license": "MIT",
       "strict": false,
-      "source": { "source": "github", "repo": "samigiman/shorts-video-skills" },
+      "source": {
+        "source": "github",
+        "repo": "samigiman/shorts-video-skills"
+      },
       "skills": [
         "./animated-shorts-pipeline",
         "./elevenlabs-voiceover-handoff",
         "./fact-checked-shorts-scripting"
       ]
+    },
+    {
+      "name": "design-workflow-skills",
+      "description": "Six compact design-workflow skills: visual foundations, 7-lens critique, forms and interaction UX, UX writing and rationale, developer handoff specs, and design QA with a WCAG 2.2 audit.",
+      "category": "design",
+      "keywords": [
+        "design",
+        "ux",
+        "accessibility",
+        "wcag",
+        "handoff"
+      ],
+      "homepage": "https://github.com/samigiman/design-workflow-skills",
+      "source": {
+        "source": "github",
+        "repo": "samigiman/design-workflow-skills"
+      }
     }
   ]
 }

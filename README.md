@@ -1,6 +1,6 @@
 # samig-skills
 
-A Claude Code plugin marketplace with 12 skills, each written while doing real client work: websites, admin panels, storefronts and short-form video for businesses in Azerbaijan.
+A Claude Code plugin marketplace with 18 skills, each written while doing real client work: websites, admin panels, storefronts and short-form video for businesses in Azerbaijan.
 
 [Azərbaycanca](README.az.md)
 
@@ -18,6 +18,7 @@ Then install the plugins you want:
 /plugin install anti-slop-skills@samig-skills
 /plugin install ui-craft-skills@samig-skills
 /plugin install shorts-video-skills@samig-skills
+/plugin install design-workflow-skills@samig-skills
 ```
 
 Each plugin's source lives in its own repository (linked below). Issues and pull requests about a specific skill go there. Issues about the catalog itself (a new skill idea, a broken install) go here.
@@ -70,6 +71,19 @@ Taken from producing 50+ animated science explainers for an Azerbaijani TikTok c
 | Inter Display | `brew install --cask font-inter` | `sudo apt install fonts-inter` |
 
 The render scripts launch system Chrome; remove `channel='chrome'` to use the bundled Chromium instead.
+
+### [design-workflow-skills](https://github.com/samigiman/design-workflow-skills)
+
+Six compact skills (25–50 lines each) for the steps after the first mockup. They are adapted from [Owl-Listener/designer-skills](https://github.com/Owl-Listener/designer-skills) (MIT).
+
+| Skill | Use it when |
+|---|---|
+| `ui-visual-foundations` | You need hierarchy, a type scale, spacing, color, grid and responsive rules for a screen, built from the product's real tokens. |
+| `visual-design-critique` | You want a structured 7-lens review with pass, minor or major ratings and the top 3 fixes. |
+| `interaction-and-forms-ux` | You are working on forms, search, zero results, error, empty and loading states, or target sizes. |
+| `ux-writing-and-rationale` | You are writing interface copy, or explaining a design decision to stakeholders. |
+| `design-handoff-spec` | An approved design needs an implementation spec with states, tokens, accessibility and acceptance criteria. |
+| `design-qa-and-accessibility` | You are checking a build against the design, or running a WCAG 2.2 AA audit. |
 
 ## Contributing
 

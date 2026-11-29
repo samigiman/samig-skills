@@ -1,6 +1,6 @@
 # samig-skills
 
-Claude Code üçün plugin bazarı: 12 skill. Hər biri real müştəri işi zamanı yazılıb: Azərbaycandakı bizneslər üçün saytlar, admin panellər, onlayn mağazalar və qısa videolar.
+Claude Code üçün plugin bazarı: 18 skill. Hər biri real müştəri işi zamanı yazılıb: Azərbaycandakı bizneslər üçün saytlar, admin panellər, onlayn mağazalar və qısa videolar.
 
 [English](README.md)
 
@@ -18,6 +18,7 @@ Sonra lazım olan plugini quraşdırın:
 /plugin install anti-slop-skills@samig-skills
 /plugin install ui-craft-skills@samig-skills
 /plugin install shorts-video-skills@samig-skills
+/plugin install design-workflow-skills@samig-skills
 ```
 
 Hər pluginin mənbə kodu öz reposundadır. Konkret skill barədə issue və PR-ları həmin repoya göndərin. Kataloqun özü ilə bağlı məsələlər (yeni skill ideyası, quraşdırma xətası) bura aiddir.
@@ -29,6 +30,7 @@ Hər pluginin mənbə kodu öz reposundadır. Konkret skill barədə issue və P
 | [anti-slop-skills](https://github.com/samigiman/anti-slop-skills) | "AI ilə yığılmış" görünüşün (bənövşəyi gradient, emoji ikon, şablon hero, uydurma rəqəm) qarşısını alır və mövcud kodda tapıb təmizləyir. Mətn üçün AZ/EN/RU dəstəyi var. |
 | [ui-craft-skills](https://github.com/samigiman/ui-craft-skills) | 6 dar UX/UI skill: orijinal vizual istiqamət, nümunəyə sadiq dizayn, mağaza axınları, admin panellər, responsive yoxlama, brendi qoruyaraq təmizləmə. |
 | [shorts-video-skills](https://github.com/samigiman/shorts-video-skills) | TikTok, Reels və Shorts üçün animasiyalı 1080×1920 videolar: səhnə pipeline-ı, ElevenLabs səsləndirmə, faktları yoxlanmış ssenari. |
+| [design-workflow-skills](https://github.com/samigiman/design-workflow-skills) | 6 qısa dizayn skilli: vizual əsaslar, 7 meyarlı tənqid, formalar və vəziyyətlər, UX mətn, developerə təhvil, QA və WCAG 2.2 yoxlaması. [Owl-Listener/designer-skills](https://github.com/Owl-Listener/designer-skills) əsasında hazırlanıb. |
 
 Hər skillin ətraflı izahı [README.md](README.md) faylındadır.
 
