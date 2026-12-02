@@ -39,4 +39,4 @@ Add the skill to the plugin it fits, or start a new plugin repository. Install i
 
 ## 6. Publish and list it
 
-Push the plugin repository, add or update its entry in this catalog's `marketplace.json`, and add a row to the README table.
+Push the plugin repository, then add or update its entry in [`.claude-plugin/marketplace.json`](../.claude-plugin/marketplace.json). Follow the [contributing guide](../CONTRIBUTING.md#adding-a-plugin-to-the-catalog) to validate the catalog, and update the matching plugin table in the [README](../README.md#plugins).
