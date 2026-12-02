@@ -6,7 +6,7 @@ Thanks for helping. Contributions are welcome in English, Azerbaijani or Russian
 
 | You want to | Go to |
 |---|---|
-| Fix or improve an existing skill | That plugin's repository: [anti-slop-skills](https://github.com/samigiman/anti-slop-skills), [ui-craft-skills](https://github.com/samigiman/ui-craft-skills), [shorts-video-skills](https://github.com/samigiman/shorts-video-skills) |
+| Fix or improve an existing skill | That plugin's repository: [anti-slop-skills](https://github.com/samigiman/anti-slop-skills), [ui-craft-skills](https://github.com/samigiman/ui-craft-skills), [shorts-video-skills](https://github.com/samigiman/shorts-video-skills), [design-workflow-skills](https://github.com/samigiman/design-workflow-skills), [phone-use-skills](https://github.com/samigiman/phone-use-skills) |
 | Report a skill that triggered at the wrong time or gave a bad result | An issue in that plugin's repository, with the prompt you used and what happened |
 | Propose a new skill or plugin for the catalog | An issue here, using the **New skill** template |
 | Fix the catalog (install problems, README, marketplace.json) | A pull request here |
