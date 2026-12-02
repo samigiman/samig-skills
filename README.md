@@ -71,7 +71,7 @@ Taken from producing 50+ animated science explainers for an Azerbaijani TikTok c
 | Poppins | `brew install --cask font-poppins` | `mkdir -p ~/.local/share/fonts && for w in Bold Black; do curl -fsSL https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-$w.ttf -o ~/.local/share/fonts/Poppins-$w.ttf; done && fc-cache -f` |
 | Inter Display | `brew install --cask font-inter` | `sudo apt install fonts-inter` |
 
-The render scripts launch system Chrome; remove `channel='chrome'` to use the bundled Chromium instead.
+The [renderer](https://github.com/samigiman/shorts-video-skills/blob/main/animated-shorts-pipeline/scripts/render.py) uses an installed Google Chrome by default (`channel='chrome'`). To use the Chromium downloaded by the commands above, remove `channel='chrome'` from the renderer's `p.chromium.launch(...)` call.
 
 ### [design-workflow-skills](https://github.com/samigiman/design-workflow-skills)
 
