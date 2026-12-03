@@ -40,6 +40,8 @@ Hər skillin ətraflı izahı [README.md](README.md) faylındadır.
 
 Hər ölçüdə töhfə qəbul olunur: skilldə səhvi düzəltmək, yeni nümunə əlavə etmək, tərcümə etmək, yeni skill təklif etmək. Ətraflı: [CONTRIBUTING.md](CONTRIBUTING.md).
 
+Öz layihə təcrübənizdən yeni skill hazırlamaq üçün [bu bələdçiyə](docs/skill-from-project.md) baxın (ingiliscə).
+
 ## Lisenziya
 
 MIT.
