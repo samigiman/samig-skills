@@ -10,4 +10,4 @@ labels: new-skill
 
 **Why existing skills don't cover it:**
 
-**Example:** One real prompt and the result you want.
+**Example:** One representative prompt and the result you want. Use fictional or anonymized details, and remove credentials and local paths.
