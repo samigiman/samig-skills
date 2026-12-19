@@ -108,6 +108,23 @@
         "source": "github",
         "repo": "samigiman/phone-use-skills"
       }
+    },
+    {
+      "name": "claude-setup-skills",
+      "description": "Audit and re-tune your own Claude Code setup against a current guide: leaner CLAUDE.md, deny rules for secrets and irreversible commands, pruned allow rules, autoMode, and a global stop-hook verification gate.",
+      "category": "developer-tools",
+      "keywords": [
+        "claude-code",
+        "settings",
+        "permissions",
+        "hooks",
+        "verification"
+      ],
+      "homepage": "https://github.com/samigiman/claude-setup-skills",
+      "source": {
+        "source": "github",
+        "repo": "samigiman/claude-setup-skills"
+      }
     }
   ]
 }

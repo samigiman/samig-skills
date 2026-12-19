@@ -1,6 +1,6 @@
 # samig-skills
 
-A Claude Code plugin marketplace with 19 skills, each written while doing real work: websites, admin panels, storefronts, short-form video and phone automation for businesses in Azerbaijan.
+A Claude Code plugin marketplace with 20 skills, each written while doing real work: websites, admin panels, storefronts, short-form video and phone automation for businesses in Azerbaijan, plus one for keeping your own Claude Code setup current.
 
 [Azərbaycanca](README.az.md)
 
@@ -20,6 +20,7 @@ Then install the plugins you want:
 /plugin install shorts-video-skills@samig-skills
 /plugin install design-workflow-skills@samig-skills
 /plugin install phone-use-skills@samig-skills
+/plugin install claude-setup-skills@samig-skills
 ```
 
 Each plugin's source lives in its own repository (linked below). Issues and pull requests about a specific skill go there. Issues about the catalog itself (a new skill idea, a broken install) go here.
@@ -93,6 +94,14 @@ Written while answering "computer use exists, so what about phones?" and testing
 | Skill | Use it when |
 |---|---|
 | `phone-use` | An agent should operate a phone: Android over ADB (numbered UI tree, tap, type, swipe, non-ASCII text), an iPhone through macOS iPhone Mirroring, or a Claude-powered iOS Shortcut agent that runs inside the iPhone and adds reminders, events, alarms, calls and message drafts. |
+
+### [claude-setup-skills](https://github.com/samigiman/claude-setup-skills)
+
+Written while applying a new Claude Code best-practices guide to two machines, where the setup from the first one did not transfer as is.
+
+| Skill | Use it when |
+|---|---|
+| `claude-setup-audit` | You want your CLAUDE.md files, settings, permissions, skills, plugins and hooks checked against a current guide: outdated or conflicting rules removed, deny rules for secrets and irreversible commands, and a global stop-hook verification gate. It shows a plan and waits for your yes. |
 
 ## Contributing
 
